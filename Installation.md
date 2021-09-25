@@ -17,8 +17,8 @@ Install these before you start the installation process.
 * Open up the command line in this folder, an easy way of doing this is by simply clicking the path field in windows explorer and typing 'cmd' and press enter.
 ![How to open CMD from windows explorer](https://i.imgur.com/LT6UwEe.png)
 * With the command line open, type the following commands to download the required applications:
-> 1. `git pull https://github.com/Rachnus/osrs-gimp-tracker-frontend.git`
-> 2. `git pull https://github.com/Rachnus/osrs-gimp-tracker-backend.git`
+> 1. `git clone https://github.com/Rachnus/osrs-gimp-tracker-frontend.git`
+> 2. `git clone https://github.com/Rachnus/osrs-gimp-tracker-backend.git`
 
 
 ## Grabbing the assets
