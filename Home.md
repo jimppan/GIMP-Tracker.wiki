@@ -1,1 +1,1 @@
-Welcome to the GIMP-Tracker wiki!
+# Welcome to the GIMP-Tracker wiki!
