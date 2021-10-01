@@ -37,9 +37,10 @@ The folder structure should look like this:
 
 ### Front-End
 1. First install http-server by opening the command line (cmd) and typing the following command `npm install --global http-server`
-2. Take a look inside the `start_http_server.bat` folder incase you would want to change the port, or launch the server with any other commands, list of commands can be found here [https://www.npmjs.com/package/http-server](https://www.npmjs.com/package/http-server)
-3. (Optional) If you really care about security, you could enable TLS/SSL, theres instructions [here](https://www.npmjs.com/package/http-server) on how to do it, but theres nothing of value being sent between the front end and backend really..
-4. Double click the `start_http_server.bat` to launch the front end
+2. Take a look inside `osrs-gimp-tracker-frontend\public\config.js` and change the CONFIG_BACKEND_URL to point to the back-end you want to communicate with
+3. Take a look inside the `start_http_server.bat` folder incase you would want to change the port, or launch the server with any other commands, list of commands can be found here [https://www.npmjs.com/package/http-server](https://www.npmjs.com/package/http-server)
+4. (Optional) If you really care about security, you could enable TLS/SSL, theres instructions [here](https://www.npmjs.com/package/http-server) on how to do it, but theres nothing of value being sent between the front end and backend really..
+5. Double click the `start_http_server.bat` to launch the front end
 
 ![](https://i.imgur.com/aclrIRD.png)
 
