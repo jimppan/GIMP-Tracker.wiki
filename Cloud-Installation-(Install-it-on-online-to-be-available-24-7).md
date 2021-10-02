@@ -48,7 +48,7 @@ If it does, open github desktop, and commit your changes, then push, this might 
 - Open up your heroku dashboard, and create a new application, call it whatever you want, and select your closest region.
 ![](https://i.imgur.com/HAmT0El.png)
 
-- Go to `Settings` tab and scroll down to `Domains` to find the URL you will be connecting the runelite plugin and front end to. 
+- Go to `Settings` tab and scroll down to `Domains`. This is the URL you will input into the runelite plugin settings later on (aka the back-end). This URL will also be used at the end of this page to connect the front-end to the back-end
 ![](https://i.imgur.com/jXpbL6L.png)
 
 - While you're in the `Settings` tab, you can add a password for the back-end like in the image below, make sure the `KEY` is set to `GIMPTRACKER_PASSWORD` and the `VALUE` can be whatever you'd like, this is the password the user has to enter in the runelite plugin.
