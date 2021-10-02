@@ -1,6 +1,6 @@
 # Foreword
 
-Since i'm not too interested in hosting a public service for this application, you are going to have to install and host it yourself if you're interested in using this application.
+Since i'm not too interested in hosting a public service for this application, the easiest way to install this application, is to do it on your own PC.
 
 I will only be showing the installation process for windows
 
