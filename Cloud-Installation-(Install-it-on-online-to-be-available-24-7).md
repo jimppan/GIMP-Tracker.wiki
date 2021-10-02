@@ -43,3 +43,45 @@ If it does, open github desktop, and commit your changes, then push, this might 
 ![](https://i.imgur.com/ZI3T5Rt.png)
 
 ### Back-End
+- First head over to the `osrs-gimp-tracker-backend` repository and fork it, just like you did with the front-end
+
+- Open up your heroku dashboard, and create a new application, call it whatever you want, and select your closest region.
+![](https://i.imgur.com/HAmT0El.png)
+
+- Go to `Settings` tab and scroll down to `Domains` to find the URL you will be connecting the runelite plugin and front end to. 
+![](https://i.imgur.com/jXpbL6L.png)
+
+- While you're in the `Settings` tab, you can add a password for the back-end like in the image below, make sure the `KEY` is set to `GIMPTRACKER_PASSWORD` and the `VALUE` can be whatever you'd like, this is the password the user has to enter in the runelite plugin.
+![](https://i.imgur.com/IBzUaA6.png)
+
+- If you don't set a password, it will default to `password123`, or whatever the password is set to in the `config.js` file of the `osrs-gimp-tracker-backend` repository.
+
+- In the `Deploy` tab, set the `Deployment Method` to GitHub and authorize yourself through github on heroku
+
+- In the `Connect to GitHub` section in the `Deploy` tab select your own github account and the name of the forked backend repository, hit search and connect the repository it finds
+
+![](https://i.imgur.com/Nju24r5.png)
+
+- Scroll down a bit and hit `Deploy Branch` under `main` branch
+![](https://i.imgur.com/j3tZ678.png)
+
+- Wait for it to build and run, it should end up looking like the image below
+![](https://i.imgur.com/bs7dImM.png)
+
+- Make sure there was no errors building it, and that its running, you can check that the app is running by going into the logs, make sure theres a print
+`Listening at http://localhost:10350`
+
+![](https://i.imgur.com/uVUOvQJ.png)
+
+### Making it all work
+- Head over to your `config.js` file in the front end repository you cloned, the `config.js` file should exist in the root folder since you moved everything around, open it up and change the value of `CONFIG_BACKEND_URL` to the URL you found in the `Settings` tab in your heroku backend app.
+
+- Save this file and commit and push that change to your front end repository using github desktop
+![](https://i.imgur.com/mmjaIiV.png)
+
+- If there was no errors in your backend, you can head over to your website (front-end repository Pages section should display the URL for this website), login on runelite, open up `GIMP Tracker` settings, and set the URL field to whatever the URL was under the Domain section in the `Settings` tab, and the password to whatever you set the `GIMPTRACKER_PASSWORD` key to. Or `password123` if you decided to not set a password.
+
+### Troubleshooting
+- If your website is not showing anything, make sure you added the `.nojekyll` file, and that its named properly
+- If your website is working, but your not seeing and maps, make sure you put the images in the right folders, a folder structure example is showcased above in the front-end section of this page
+- If your website is working, but its showing just some random text, that might be because you did not delete the `README.md` file, remove it and commit & push your changes and give it a couple minutes, since it takes some time for the website to update.
