@@ -19,7 +19,7 @@ This method is completely free, if you end up with massive amount of traffic to 
 - Once you have forked & cloned the repository, you should end up with a cloned repository of the front-end in your own repositories on your profile, go to that repository, and open up settings, select pages, and set the repository to `main` branch and click save, the URL to your website should be displayed above as it does in the screenshot after a while.
 ![](https://i.imgur.com/RHhy42r.png)
 
-- Now first thing you need to add to this repository is a `.nojekkyll` file, which is just an empty file with no name under the extension .nojekkyll. Simply create a new file and just call it `.nojekkyll`. Nothing less, nothing more, and place it in the root directory of the repository, so it should be on the same folder level as the `public` folder
+- Now first thing you need to add to this repository is a `.nojekyll` file, which is just an empty file with no name under the extension .nojekyll. Simply create a new file and just call it `.nojekyll`. Nothing less, nothing more, and place it in the root directory of the repository, so it should be on the same folder level as the `public` folder
 
 - Next, head over to the `osrs-gimp-tracker-frontend` repository again, and go to releases to download all the required assets for the frontend, download them, extract them into `public/img`
 
