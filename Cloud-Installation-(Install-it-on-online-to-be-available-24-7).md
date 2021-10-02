@@ -83,5 +83,6 @@ If it does, open github desktop, and commit your changes, then push, this might 
 
 ### Troubleshooting
 - If your website is not showing anything, make sure you added the `.nojekyll` file, and that its named properly
-- If your website is working, but your not seeing and maps, make sure you put the images in the right folders, a folder structure example is showcased above in the front-end section of this page
-- If your website is working, but its showing just some random text, that might be because you did not delete the `README.md` file, remove it and commit & push your changes and give it a couple minutes, since it takes some time for the website to update.
+- If your website is working, but you're not seeing any maps, make sure you put the images in the right folders, a folder structure example is showcased above in the front-end section of this page
+- If your website is working, but its showing just some random text, that might be because you did not delete the `README.md` file, remove it and commit & push your changes
+- Give it a couple minutes after you commit a change to your website, as it usually takes some time to take effect
