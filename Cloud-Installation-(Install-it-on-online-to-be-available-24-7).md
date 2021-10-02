@@ -21,7 +21,7 @@ I decided to host my own testing site privately, you can only do so if you have 
 - Once you have forked & cloned the repository, you should end up with a cloned repository of the front-end in your own repositories on your profile, go to that repository, and open up settings, select pages, and set the repository to `main` branch and click save, the URL to your website should be displayed above as it does in the screenshot after a while.
 ![](https://i.imgur.com/RHhy42r.png)
 
-- Open up the root folder of this repository on your PC, open up the `public` folder, and move everything inside of that folder, to the root folder, so basically move everything one step up. After that you may remove files such as `.gitignore`, `LICENSE`, `start_http_server.bat`, `package-lock.json`, `README.md`, you wont be needing them.
+- Open up the root folder of this repository on your PC, open up the `public` folder, and move everything inside of that folder, to the root folder, so basically move everything one step up. After that you may remove files such as `.gitignore`, `LICENSE`, `start_http_server.bat`, `package-lock.json`, `README.md`, you wont be needing them. Also remove the empty `public` folder.
 
 - Now you need to add a `.nojekyll` file, which is just an empty file with no name under the extension .nojekyll. Simply create a new file and just call it `.nojekyll`. Nothing less, nothing more, and place it in the root directory of the repository
 
